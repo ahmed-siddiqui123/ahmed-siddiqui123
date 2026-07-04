@@ -7,13 +7,13 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 🌱 I’m currently learning **I am currently learning full-stack web development and improving my skills in React and JavaScript.**
+- 🌱 *I am currently learning full-stack web development and improving my skills in React and JavaScript.**
 
-- 👨‍💻 All of my projects are available at [All of my projects are available on my GitHub profile.](All of my projects are available on my GitHub profile.)
+- 👨‍💻  [All of my projects are available on my GitHub profile.]
 
-- 📝 I regularly write articles on [I regularly write articles on my blog.](I regularly write articles on my blog.)
+- 📝  [I regularly write articles on my blog.]
 
-- 💬 Ask me about **Ask me about React, JavaScript, and frontend development.All of my projects are available on my GitHub profile.**
+- 💬 *Ask me about React, JavaScript, and frontend development.All of my projects are available on my GitHub profile.**
 
 - 📫 How to reach me **ahad26042@gmail.com**
 
