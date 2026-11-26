@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
 
-- 🌱 *I am currently learning full-stack web development and improving my skills in React and JavaScript.**
+- 🌱 *I am currently learning DIGITAL MARKETING and improving my skills in WORD  PRESS AND SEO .**
 
 - 👨‍💻  [All of my projects are available on my GitHub profile.]
 
